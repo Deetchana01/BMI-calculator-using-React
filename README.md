@@ -1,6 +1,6 @@
 # Ex.06 - BMI Calculator Using React
 ## Date: 28.08.2026
-## Aim
+## Aim 
 
 To design and develop a responsive and interactive Body Mass Index (BMI) Calculator using React that accepts the user's height and weight and calculates the BMI to determine the corresponding BMI category.
 
